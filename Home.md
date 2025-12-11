@@ -10,7 +10,7 @@ Providers are registered from JSON configuration files placed in a special folde
 
 **Alternatively**, you do not need to do any of this and can just call the Papyrus API function that is shipped with this mod to change any translation any time you want:
 ```papyrus
-String Function OnDynamicTranslationRequest(String a_key)
+Function DynamicTranslateV1(String a_key, String a_val)
 ```
 
 ---
