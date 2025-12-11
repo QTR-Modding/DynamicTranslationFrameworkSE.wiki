@@ -13,6 +13,8 @@ Providers are registered from JSON configuration files placed in a special folde
 Function DynamicTranslateV1(String a_key, String a_val)
 ```
 
+Give the key without `$` prefix.
+
 ---
 
 ## Configuration Files
